@@ -1,0 +1,6 @@
+# local cryptography keys
+*.key
+keys/
+
+# go build output
+pqc-bridge.exe
